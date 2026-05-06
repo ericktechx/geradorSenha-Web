@@ -17,8 +17,8 @@ body {
     display: flex;
     justify-content: flex-start;
     flex-direction: column;
-    height: 100vh;
-    margin: 0;
+    min-height: 100vh;
+   
     padding: 40px;
     background: var(--cor-body);
     color: #fff;
@@ -44,8 +44,38 @@ main {
     background: var(--cor-card);
 }
 
+footer {
+    width: 60%;
+    height: 5%;
+    margin-top: 12vh;
+    margin-bottom: 1%;
+    margin-bottom: 1%;
+    padding: 10px 20px;
+    box-shadow: 0 0 10px var(--cor-sombra);
+    background: var(--cor-card);
+    border-radius: 8px;
+    font-size: 14px;
+    text-align: center;
+}
+
+footer a {
+    color: var(--cor-destaque);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
 @media (max-width: 400px) {
     main {
         padding: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    footer {
+        width: 80%;
     }
 }
