@@ -57,3 +57,8 @@ copia.addEventListener("click", () => {
     copia.innerText = "✅ Copiado!"
     setTimeout(() => (copia.innerText = "📋 Copiar"), 2000)
 })
+
+// Se a página for recarregada, o campo de "Resposta", volta a ficar em branco
+window.addEventListener("load", () => {
+    document.getElementById("inResposta").value = ""
+})
