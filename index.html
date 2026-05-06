@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="assets/icones/favicon.png">
+    <title>Gerador de Senha WEB</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/form.css">
+</head>
+<body>
+    <main>
+        <form>
+            <h1>🔒 Gerador de Senhas 🔐</h1>
+
+            <!-- Comprimento: min/max definidos aqui refletem a validação no JS -->
+            <div class="formulario">
+                <label>Comprimento da Senha: </label>
+                <input type="number" id="inComprimento" min="4" max="21" value="8">
+            </div>
+
+            <!-- Checkboxes iniciam marcados — ao menos um deve permanecer ativo -->
+            <div class="formulario">
+                <label><input type="checkbox" id="inMaiusculas" checked>Incluir letras maiúsculas</label>
+                <label><input type="checkbox" id="inMinusculas" checked>Incluir letras minúsculas</label>
+                <label><input type="checkbox" id="inNumeros" checked>Incluir números</label>
+                <label><input type="checkbox" id="inSimbolos" checked>Incluir símbolos</label>
+            </div>
+            <input type="submit" value=" Gerar Senha ">
+        </form>
+
+        <!-- Campo readonly: preenchido via JS; botão aciona cópia para área de transferência -->
+        <div class="output">
+            <input type="text" id="inResposta" readonly>
+            <button id="inCopiar"> Copiar </button>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

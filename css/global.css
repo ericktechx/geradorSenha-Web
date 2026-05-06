@@ -1,0 +1,41 @@
+/* garante que padding/border não somem à largura declarada */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+    /* ── Opção 2: Verde meia-noite ───────────────────── */
+    --cor-body:    #0e1e1a;
+    --cor-card:    #142e27;
+    --cor-sombra:  #0b3d2e;
+    --cor-destaque:#17a36b;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background: var(--cor-body);
+    color: #fff;
+    font-family: arial, sans-serif;
+    align-items: center;
+}
+
+/* Card central que envolve o formulário e o output */
+main {
+    width: 380px;
+    max-width: 90%;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px var(--cor-sombra);
+    background: var(--cor-card);
+}
+
+@media (max-width: 400px) {
+    main {
+        padding: 20px;
+    }
+}

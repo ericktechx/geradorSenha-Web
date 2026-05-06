@@ -1,0 +1,72 @@
+h1 {
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+/* Agrupa label + controle em coluna, mantendo espaçamento consistente entre grupos */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+label {
+    margin-top: 5px;
+    font-size: 0.95rem;
+}
+
+input[type="number"] {
+    padding: 8px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    background: var(--cor-sombra);
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+input[type="submit"]:hover {
+    background: var(--cor-destaque);
+}
+
+.output {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.output input {
+    flex: 1;
+    min-width: 0; /* evita overflow no flexbox em telas pequenas */
+    max-width: 250px;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+/* Botão "Copiar" compartilha alguns aspectos visuais com o submit */
+button {
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    background: #0f5c2e;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #25c45a;
+}
